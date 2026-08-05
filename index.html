@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>alwaysboner | Software Engineer & Systems Developer</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #c9d1d9;
+      --heading: #f0f6fc;
+      --accent: #58a6ff;
+      --subtext: #8b949e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+    }
+    h1 { color: var(--heading); font-size: 2.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--subtext); font-size: 1.1rem; }
+    .links { margin-top: 1rem; display: flex; gap: 1rem; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    section { margin-bottom: 2.5rem; }
+    h2 { color: var(--heading); font-size: 1.4rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    .project-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card h3 { color: var(--heading); font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--text); font-size: 0.95rem; margin-bottom: 0.8rem; }
+    .tag {
+      display: inline-block;
+      background: rgba(56, 139, 253, 0.15);
+      color: var(--accent);
+      padding: 0.2rem 0.6rem;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      margin-right: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>alwaysboner</h1>
+    <p class="subtitle">Software Engineer & Systems Infrastructure Developer</p>
+    <div class="links">
+      <a href="https://github.com/alwaysboner" target="_blank">GitHub Profile</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Featured Software Projects</h2>
+    <div class="project-grid">
+      <div class="card">
+        <h3>OpenMinis Ops</h3>
+        <p>Portable VM baseline and developer orchestration tooling featuring LiteLLM model routing, OSC 52 clipboard syncing, and automated systemd service management.</p>
+        <div>
+          <span class="tag">Python</span>
+          <span class="tag">Bash</span>
+          <span class="tag">Systemd</span>
+          <span class="tag">LiteLLM</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Creative UI</h3>
+        <p>Single-page generative AI workbench supporting multi-reference prompt orchestration, Server-Sent Events (SSE) streaming, usage analytics, and identity anchor stashing.</p>
+        <div>
+          <span class="tag">FastAPI</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">SSE</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Draw Things Config Optimizer</h3>
+        <p>Interactive web application for optimizing generative model parameters, prompt front-loading, and hardware-constrained inference settings.</p>
+        <div>
+          <span class="tag">TypeScript</span>
+          <span class="tag">React</span>
+          <span class="tag">Tailwind</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Stack</h2>
+    <p>Systems programming, cloud deployment (Azure/Linux), web frontend/API architecture, LLM/Generative AI infrastructure, Python, TypeScript, Bash, Docker, FastAPI.</p>
+  </section>
+</body>
+</html>
